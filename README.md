@@ -2,7 +2,7 @@
 Capstone project for [ML Zoomcamp 2026](https://datatalks.club/courses/ml-zoomcamp/2026) by DataTalks.Club.
 
 
-##Problem
+## Problem
 Given a hotel review on Booking.com, can we predict whether the reviewer gave a high score — based on the word count of his/her negative or positive word count, as well as the travel details?
 
 Using the 515K Hotel Reviews in Europe dataset (1,493 hotels, scraped from Booking.com), this is framed as a binary classification problem. The target threshold is determined through EDA on the Reviewer_Score distribution.
