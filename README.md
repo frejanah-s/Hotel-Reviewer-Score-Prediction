@@ -19,8 +19,10 @@ Though this model is built for NLP/sentiment analysis use case, to leverage this
 Logistic Regression → Decision Tree → Random Forest → XGBoost
 
 ## Repo Structure
+```
 ├── notebook.ipynb       # EDA + model training
 ├── train.py             # final training script
 ├── predict.py           # FastAPI inference endpoint
 ├── Dockerfile
 └── README.md
+```
